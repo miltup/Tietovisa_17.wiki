@@ -1,0 +1,1 @@
+Projektin pohja on tehty käyttämällä Bootstrap v5.1.3-sovelluskehystä. Lisäksi on käytetty HTML 5-merkintäkieltä, CSS-tyylisivuja ja Javascript-ohjelmointikieltä.
