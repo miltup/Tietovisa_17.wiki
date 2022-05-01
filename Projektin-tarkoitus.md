@@ -1,0 +1,1 @@
+Tämä sivusto on tehty ryhmätyönä ammattikorkeakouluopintojen web-projekti-kurssia varten. Projektin tavoitteena oli tuottaa sivusto ala-aste ikäisille, jota voidaan käyttää koulussa tunneilla.
