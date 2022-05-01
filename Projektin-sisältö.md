@@ -1,0 +1,1 @@
+Projekti sisältää etusivun ja tietoja-sivun. Lisäksi jokainen ryhmänjäsen on tehnyt oman tietovisa-sivun. Tietovisa-sivuilla on kaksi matikkavisaa ja yksi englanninkielen-visa.
